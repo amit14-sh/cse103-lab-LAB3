@@ -1,62 +1,41 @@
-
-# Markdown Syntax Guide
-
-## 1. Headings
-
-# Heading 1
+# Heading 1 (largest)
 ## Heading 2
 ### Heading 3
 
-## 2. Text Formatting
+**Bold text**, *Italic text*, ~~Strikethrough~~
 
-**Bold text**
-
-*Italic text*
-
-~~Strikethrough text~~
-
-## 3. Unordered List
+Unordered list:
 
 - Item A
 - Item B
-  - Nested item B1
+  - Nested item B1 (indent with 2 spaces)
 
-## 4. Ordered List
+Ordered list:
 
 1. First step
 2. Second step
-3. Third step
 
-## 5. Inline Code
+Inline code: `print("Hello")`
 
-Use `print("Hello")` to display a message.
-
-## 6. Fenced Code Block
+Fenced code block (use language name for syntax highlighting):
 
 ```python
 def greet(name):
     return f"Hello, {name}!"
 ```
 
-## 7. Hyperlink
+Hyperlink: [GitHub](https://github.com)
 
-[GitHub](https://github.com)
-
-## 8. Table
+Table:
 
 | Column 1 | Column 2 | Column 3 |
-|----------|:--------:|----------:|
-| Left     | Centre   | Right     |
+|----------|:--------:|---------:|
+| Left     | Centre   | Right    |
 
-## 9. Blockquote
+Blockquote:
 
 > An important note or reference goes here.
 
-## 10. Horizontal Divider
+Horizontal divider:
 
 ---
-
-## Conclusion
-
-Markdown is a lightweight markup language used to
-format documentation, README files, and GitHub projects.
